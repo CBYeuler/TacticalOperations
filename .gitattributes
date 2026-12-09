@@ -1,0 +1,41 @@
+# Normalize text for reproducible cross-platform diffs.
+* text=auto
+.gitignore text eol=lf
+.gitattributes text eol=lf
+*.txt text eol=lf
+*.cs text eol=lf
+*.shader text eol=lf
+*.hlsl text eol=lf
+*.cginc text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.meta text eol=lf
+*.unity text eol=lf
+*.prefab text eol=lf
+*.asset text=auto eol=lf
+*.mat text eol=lf
+*.controller text eol=lf
+*.anim text eol=lf
+*.inputactions text eol=lf
+*.shadergraph text eol=lf
+
+# Preserve binary assets byte for byte. Current largest source asset is ~4 MiB;
+# no current file requires Git LFS. Configure LFS before adding large source art.
+*.fbx binary
+*.FBX binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.psd binary
+*.exr binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.mp4 binary
+*.webm binary
+*.ttf binary
+*.otf binary
+*.unitypackage binary
